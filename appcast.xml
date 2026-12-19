@@ -4,21 +4,17 @@
     <title>Flickbar</title>
     <link>https://flickbar.parsakp.com/</link>
     <item>
-      <title>Flickbar 1.3.0</title>
-      <pubDate>Wed, 11 Nov 2026 07:26:00 +0000</pubDate>
-      <sparkle:version>1.3.0</sparkle:version>
-      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <title>Flickbar 1.3.1</title>
+      <pubDate>Sat, 19 Dec 2026 08:08:00 +0000</pubDate>
+      <sparkle:version>1.3.1</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/flickbar/flickbar/releases/tag/v1.3.0</link>
+      <link>https://github.com/flickbar/flickbar/releases/tag/v1.3.1</link>
       <sparkle:fullReleaseNotesLink>https://github.com/flickbar/flickbar/blob/main/CHANGELOG.md</sparkle:fullReleaseNotesLink>
-      <description sparkle:format="markdown"><![CDATA[### Added
+      <description sparkle:format="markdown"><![CDATA[### Fixed
 
-- **Full Screen from the Dock.** Assign Full Screen to Pinch Out or another gesture on an app's Dock icon to toggle its focused window into or out of full screen; Pinch Out still does nothing by default.
-
-### Fixed
-
-- Gestures on a Safari web app's Dock icon work again after the web app is re-created; before, they did nothing until Flickbar was restarted.]]></description>
-      <enclosure url="https://github.com/flickbar/flickbar/releases/download/v1.3.0/Flickbar-1.3.0.zip" sparkle:edSignature="iDJueeDbByIw+OScdD+JLrIWwMGWegzxicJvWAMUx79nt/5vSU0gV0GlQtwLHWbuUfA6CglDPFX6ZQtEjtDtDg==" length="4219048" type="application/octet-stream"/>
+- Scrolling works again in full-screen windows of some apps, such as Claude and VS Code. Before, Flickbar took the full window as the title bar and stopped all scrolling in it.]]></description>
+      <enclosure url="https://github.com/flickbar/flickbar/releases/download/v1.3.1/Flickbar-1.3.1.zip" sparkle:edSignature="OP90XCtFVwh8kb11VVmQpet7OQahSy0/aWcXmZyjzNHqaZKIcyu8vmR76YK5MDi2yR/7uojv6HUTzWUzAIDfCQ==" length="4219829" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
